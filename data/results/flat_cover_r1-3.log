@@ -1,0 +1,2 @@
+[{"r": 1, "size": 1, "max_flat_dim_inside": 0, "cover_flats": 1, "partition": true, "ok": true}, {"r": 2, "size": 6, "max_flat_dim_inside": 1, "cover_flats": 3, "partition": true, "ok": true}, {"r": 3, "size": 28, "max_flat_dim_inside": 2, "cover_flats": 7, "partition": true, "ok": true}]
+ALL PASS

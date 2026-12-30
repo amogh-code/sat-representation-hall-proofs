@@ -1,0 +1,90 @@
+{
+ "G(W5)": {
+  "m": 103,
+  "N": 216,
+  "theta_numeric": 102.2361,
+  "fires": true,
+  "exact": true,
+  "t": "m-1/2",
+  "denominator": 10000,
+  "sat": false,
+  "hall_cert": false
+ },
+ "G(W7)": {
+  "m": 126,
+  "N": 264,
+  "theta_numeric": 125.1099,
+  "fires": true,
+  "exact": true,
+  "t": "m-1/2",
+  "denominator": 10000,
+  "sat": false,
+  "hall_cert": false
+ },
+ "G(K3)": {
+  "m": 73,
+  "N": 153,
+  "theta_numeric": 72.0,
+  "fires": true,
+  "exact": true,
+  "t": "m-1/2",
+  "denominator": 10000,
+  "sat": false,
+  "hall_cert": true
+ },
+ "G(K4)": {
+  "m": 82,
+  "N": 172,
+  "theta_numeric": 82.0,
+  "fires": false,
+  "exact": false,
+  "sat": true,
+  "hall_cert": false
+ },
+ "Tseitin(C9), 2-CNF": {
+  "m": 18,
+  "N": 36,
+  "theta_numeric": 17.4404,
+  "fires": true,
+  "exact": true,
+  "t": "m-1/2",
+  "denominator": 10000,
+  "sat": false
+ },
+ "tseitin_random(6,0)": {
+  "m": 26,
+  "N": 84,
+  "theta_numeric": 26.0,
+  "fires": false,
+  "exact": false,
+  "sat": false
+ },
+ "tseitin_random(6,1)": {
+  "m": 26,
+  "N": 84,
+  "theta_numeric": 26.0,
+  "fires": false,
+  "exact": false,
+  "sat": false
+ },
+ "random3cnf_n8_m60_s0": {
+  "m": 60,
+  "N": 180,
+  "theta_numeric": 60.0,
+  "fires": false,
+  "exact": false,
+  "sat": false
+ },
+ "random3cnf_n8_m60_s1": {
+  "m": 60,
+  "N": 180,
+  "theta_numeric": 60.0,
+  "fires": false,
+  "exact": false,
+  "sat": false
+ },
+ "_meta": {
+  "seconds": 306.4,
+  "ok": true
+ }
+}

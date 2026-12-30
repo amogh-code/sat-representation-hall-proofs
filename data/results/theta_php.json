@@ -1,0 +1,35 @@
+{
+ "PHP(3,2)": {
+  "m": 9,
+  "N": 18,
+  "theta_numeric": 7.5981,
+  "fires": true,
+  "exact": true,
+  "t": "m-1/2",
+  "denominator": 10000,
+  "sat": false,
+  "hall_cert": true
+ },
+ "PHP(4,3)": {
+  "m": 22,
+  "N": 48,
+  "theta_numeric": 21.0,
+  "fires": true,
+  "exact": true,
+  "t": "m-1/2",
+  "denominator": 10000,
+  "sat": false,
+  "hall_cert": true
+ },
+ "PHP(5,4)": {
+  "m": 45,
+  "N": 100,
+  "theta_numeric": 44.0,
+  "fires": true,
+  "exact": true,
+  "t": "m-1/2",
+  "denominator": 10000,
+  "sat": false,
+  "hall_cert": true
+ }
+}

@@ -1,0 +1,10 @@
+# Lean replay, 2026-12-30T16:58:28Z, Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release), Mathlib v4.19.0
+## Fooling.lean sha256 a1ba285e594e6101f70e1cc0e09d5695972299a48ff909c8b99b1fad6af9ad15
+'Fooling.linearIndependent_of_fooling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fooling.card_le_finrank_of_fooling' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+## Dimension.lean sha256 27ad6cf07480da584ce3c5bb9088118f54ec1b501c7752dd6e2ad0c9750cb062
+'AlgObstruction.two_pow_le_finrank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlgObstruction.two_pow_le_finrank_zero_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlgObstruction.diag_finrank' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0

@@ -1,0 +1,134 @@
+{
+ "A1_scalar_collapse_3vars": {
+  "ok": true,
+  "formulas": 2952,
+  "evaluations": 23616,
+  "mismatches": 0
+ },
+ "A1_idempotents_box3": {
+  "ok": true,
+  "box_size": 2401,
+  "idempotents": [
+   [
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    0,
+    0
+   ]
+  ]
+ },
+ "A2_tight_model_Qpow2n": {
+  "ok": true,
+  "dims": {
+   "1": 2,
+   "2": 4,
+   "3": 8,
+   "4": 16
+  }
+ },
+ "A2_hall_fooling_family": {
+  "ok": true,
+  "pairs_checked": 1302,
+  "checker_valid": 1302,
+  "note": "F_a & F_b (a!=b) has a 2-pigeon checker-valid Hall certificate and is UP-refutable; F_a & F_a SAT"
+ },
+ "A2_counterexample_disjoint_only_dim1": {
+  "ok": true,
+  "random_disjoint_pairs": 2000
+ },
+ "A2_counterexample_unit_nilpotent": {
+  "ok": true,
+  "cases": 7380,
+  "mismatches": 0
+ },
+ "B1_reduction_vs_3COL": {
+  "ok": true,
+  "graphs": 1128,
+  "three_colourable": 1056,
+  "seconds": 1.4
+ },
+ "B1_certificates_valid": {
+  "ok": true,
+  "valid": 1056
+ },
+ "B2_GX_sat_iff_K4": {
+  "ok": true,
+  "graphs": 1128
+ },
+ "B3_flip_lemma_premise": {
+  "ok": true,
+  "note": "every non-class clause of G(X) is an all-negative binary clause"
+ },
+ "C1_explicit_integer_theta_certificates": {
+  "ok": true,
+  "instances": [
+   {
+    "instance": "PHP(3,2)",
+    "m": 9,
+    "N": 18,
+    "colours": 8,
+    "exact_cert_theta_le": 8,
+    "ok": true
+   },
+   {
+    "instance": "PHP(4,3)",
+    "m": 22,
+    "N": 48,
+    "colours": 21,
+    "exact_cert_theta_le": 21,
+    "ok": true
+   },
+   {
+    "instance": "PHP(5,4)",
+    "m": 45,
+    "N": 100,
+    "colours": 44,
+    "exact_cert_theta_le": 44,
+    "ok": true
+   },
+   {
+    "instance": "PHP(6,5)",
+    "m": 81,
+    "N": 180,
+    "colours": 80,
+    "exact_cert_theta_le": 80,
+    "ok": true
+   },
+   {
+    "instance": "G(K3)",
+    "m": 73,
+    "N": 153,
+    "colours": 72,
+    "exact_cert_theta_le": 72,
+    "ok": true
+   },
+   {
+    "instance": "G(C5)",
+    "m": 94,
+    "N": 197,
+    "colours": 93,
+    "exact_cert_theta_le": 93,
+    "ok": true
+   }
+  ]
+ },
+ "C2_sat_gives_m_clique": {
+  "ok": true,
+  "satisfiable_formulas": 159
+ },
+ "C3_fooling_family_theta_certificates": {
+  "ok": true,
+  "pairs": 70
+ },
+ "_meta": {
+  "seconds": 4.8,
+  "python": "3.13.18",
+  "referee": "hall_check.py"
+ }
+}

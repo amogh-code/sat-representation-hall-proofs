@@ -1,0 +1,10 @@
+instance,deficiency,class
+PHP(3 2),1.402,Hall certificate
+PHP(4 3),1.000,Hall certificate
+PHP(5 4),1.000,Hall certificate
+G(K3),1.000,Hall certificate
+G(W5),0.764,no Hall certificate
+G(W7),0.890,no Hall certificate
+G(K4),0.000,satisfiable
+Tseitin cubic,0.000,unrefuted
+random 3-CNF,0.000,unrefuted

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite it as below."
+title: "Proofs, certificates and checks for two papers on satisfiability: algebraic representation bounds, and Hall certificates with a Lovász theta separation"
+authors:
+  - family-names: Krishnan
+    given-names: Amogh Sai
+    affiliation: MIYOG Research
+version: "1.0"
+date-released: 2026-12-30
+license: MIT
+repository-code: "https://github.com/amogh-code/sat-representation-hall-proofs"
+references:
+  - type: article
+    title: "Algebra Does Not Shortcut Satisfiability: Exact Composition Forces Exponential Dimension"
+    authors:
+      - family-names: Krishnan
+        given-names: Amogh Sai
+    status: preprint
+  - type: article
+    title: "Easy to Check, Hard to Find: Hall Certificates and a Lovász Theta Separation in the Setting of P versus NP"
+    authors:
+      - family-names: Krishnan
+        given-names: Amogh Sai
+    status: preprint
