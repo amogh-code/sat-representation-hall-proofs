@@ -109,3 +109,9 @@ AI tools assisted with developing the ideas and proofs, implementation and draft
 ## Licence and citation
 
 MIT licence (see `LICENSE`). Citation metadata is in `CITATION.cff`.
+
+## The notes
+
+- [SWEEP: On the Elimination of Redundant Mathematical Search](https://doi.org/10.5281/zenodo.25789500)
+- [Algebra Does Not Shortcut Satisfiability: Exact Composition Forces Exponential Dimension](https://doi.org/10.5281/zenodo.25803143)
+- [Easy to Check, Hard to Find: Hall Certificates and a Lovász Theta Separation in the Setting of P versus NP](https://doi.org/10.5281/zenodo.25803521)
