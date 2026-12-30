@@ -103,8 +103,7 @@ about where the computational obligation lies, not a route to any conclusion abo
 
 ## Use of AI tools
 
-The papers, proofs, Lean formalisations and code in this repository were produced with substantial assistance from
-an AI system. The author directed the work, reviewed it and is responsible for its content.
+AI tools assisted with developing the ideas and proofs, implementation and drafting; the author directed the research and takes responsibility for all claims.
 
 ## Licence and citation
 
