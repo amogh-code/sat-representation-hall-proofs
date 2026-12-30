@@ -10,15 +10,15 @@ date-released: 2026-12-30
 license: MIT
 repository-code: "https://github.com/amogh-code/sat-representation-hall-proofs"
 references:
-  - type: article
+  - type: report
     title: "Algebra Does Not Shortcut Satisfiability: Exact Composition Forces Exponential Dimension"
     authors:
       - family-names: Krishnan
         given-names: Amogh Sai
-    status: preprint
-  - type: article
+    notes: "Technical note, not peer reviewed"
+  - type: report
     title: "Easy to Check, Hard to Find: Hall Certificates and a Lovász Theta Separation in the Setting of P versus NP"
     authors:
       - family-names: Krishnan
         given-names: Amogh Sai
-    status: preprint
+    notes: "Technical note, not peer reviewed"

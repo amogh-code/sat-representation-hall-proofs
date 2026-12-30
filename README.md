@@ -1,6 +1,7 @@
 # Proofs, certificates and checks: algebraic representation and Hall certificates for SAT
 
-Companion repository for two preprints by Amogh Sai Krishnan:
+Companion repository for two technical notes by Amogh Sai Krishnan (not peer reviewed), referred to below as
+Paper A and Paper B:
 
 - **Paper A.** *Algebra Does Not Shortcut Satisfiability: Exact Composition Forces Exponential Dimension.*
 - **Paper B.** *Easy to Check, Hard to Find: Hall Certificates and a Lovász Theta Separation in the Setting of P versus NP.*
