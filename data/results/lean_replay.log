@@ -8,8 +8,8 @@ exit 0
 'AlgObstruction.two_pow_le_finrank_zero_test' depends on axioms: [propext, Classical.choice, Quot.sound]
 'AlgObstruction.diag_finrank' depends on axioms: [propext, Classical.choice, Quot.sound]
 exit 0
-# 2026-12-30T17:31:56Z, same toolchain
-## QuaternionEncoding.lean sha256 25c4c008abc77224e59895f0b3ec74f728673b2ef2c383ebae61eb5edf635c4d
+# 2026-12-30T17:44:57Z, same toolchain
+## QuaternionEncoding.lean sha256 3dc28eacc2e419ae2c03e8f0d73fff3dc0fa3d2f93086ddda95386c13a109121
 'QuaternionEncoding.cnfQ_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QuaternionEncoding.cnfQ_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QuaternionEncoding.cnfQ_imaginary_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

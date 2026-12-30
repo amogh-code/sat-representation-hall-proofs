@@ -53,7 +53,7 @@ lean/replay.sh
 Expected: all three files compile with exit code 0 and no `sorry`, and every `#print axioms` line lists only `propext`,
 `Classical.choice` and `Quot.sound`. Expected hashes: `Fooling.lean` `a1ba285e594e6101f70e1cc0e09d5695972299a48ff909c8b99b1fad6af9ad15`,
 `Dimension.lean` `27ad6cf07480da584ce3c5bb9088118f54ec1b501c7752dd6e2ad0c9750cb062`,
-`QuaternionEncoding.lean` `25c4c008abc77224e59895f0b3ec74f728673b2ef2c383ebae61eb5edf635c4d`. The log of a replay is
+`QuaternionEncoding.lean` `3dc28eacc2e419ae2c03e8f0d73fff3dc0fa3d2f93086ddda95386c13a109121`. The log of a replay is
 `data/results/lean_replay.log`; `Fooling.lean` and `Dimension.lean` were also compiled on a second, independent machine
 with the same hashes and the same axioms.
 
@@ -97,9 +97,9 @@ SHA256SUMS       hashes of every file above
 `flats.csv` is the data of Figure 1 of Paper A and `theta.csv` the data of Figure 1 of Paper B.
 
 The scripts were written for this repository and depend on no other code. `hall_check.py` implements the definition
-of a Hall certificate in Paper B directly. `QuaternionEncoding.lean` uses its own definitions; it analyses the assumptions of a quaternion proposal attributed to
-K. A. Katayama, whose own Lean reconstruction is not redistributed here. Its Part II and III results are statements
-about where the computational obligation lies, not a route to any conclusion about P versus NP.
+of a Hall certificate in Paper B directly. `QuaternionEncoding.lean` proves the exactness of the quaternion encoding and analyses the general method of transfer
+through a correct model followed by a polynomial realisation. Its Part II and III results are statements about where
+the computational obligation lies, not a route to any conclusion about P versus NP.
 
 ## Use of AI tools
 

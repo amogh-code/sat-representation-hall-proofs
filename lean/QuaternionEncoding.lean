@@ -4,7 +4,7 @@ import Mathlib
 # Quaternion encoding of CNF evaluation, and where the cost of deciding SAT goes
 
 This file accompanies Paper A (*Algebra Does Not Shortcut Satisfiability*). It concerns the quaternion
-encoding of Boolean evaluation attributed to K. A. Katayama: `false ↦ 0`, `true ↦ 1`,
+encoding of Boolean evaluation `false ↦ 0`, `true ↦ 1`,
 `a ∧ b ↦ a b`, `a ∨ b ↦ a + b - a b`, over the integer quaternions `ℍ[ℤ]`.
 
 Part I proves that the encoding evaluates every CNF exactly under every assignment, and that all values
