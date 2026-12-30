@@ -4,7 +4,7 @@ set -euo pipefail
 cd "$(dirname "$0")"
 lake update
 lake exe cache get
-for f in Fooling.lean Dimension.lean; do
+for f in Fooling.lean Dimension.lean QuaternionEncoding.lean; do
   echo "## $f sha256 $(sha256sum "$f" | cut -d' ' -f1)"
   lake env lean "$f"
   echo "exit $?"

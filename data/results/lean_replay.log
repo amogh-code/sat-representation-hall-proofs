@@ -8,3 +8,17 @@ exit 0
 'AlgObstruction.two_pow_le_finrank_zero_test' depends on axioms: [propext, Classical.choice, Quot.sound]
 'AlgObstruction.diag_finrank' depends on axioms: [propext, Classical.choice, Quot.sound]
 exit 0
+# 2026-12-30T17:31:56Z, same toolchain
+## QuaternionEncoding.lean sha256 25c4c008abc77224e59895f0b3ec74f728673b2ef2c383ebae61eb5edf635c4d
+'QuaternionEncoding.cnfQ_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuaternionEncoding.cnfQ_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuaternionEncoding.cnfQ_imaginary_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuaternionEncoding.sat_iff_exists_readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuaternionEncoding.idempotent_eq_zero_or_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuaternionEncoding.exact_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuaternionEncoding.inP_iff_realized_exact' depends on axioms: [propext]
+'QuaternionEncoding.realizes_iff_inP_of_exact' depends on axioms: [propext]
+'QuaternionEncoding.correct_model_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuaternionEncoding.inP_iff_correct_realized_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuaternionEncoding.inP_oracleMachine' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0

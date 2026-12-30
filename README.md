@@ -22,6 +22,8 @@ evidence for the stated finite cases only; the general statements are proved in 
 |---|---|---|
 | Lean-verified | Fooling-family bound, symmetric form: for any bilinear product (no associativity, unit or commutativity) the images of a fooling family are linearly independent, so `card ≤ finrank` (Paper A, Theorem `fool`, symmetric case) | `lean/Fooling.lean` |
 | Lean-verified | Semantic variant: a multiplicative representation of Boolean functions on `n` variables with a separating readout needs dimension at least `2^n`; zero-test corollary; tightness by the diagonal algebra (Paper A, Proposition `weak` (c), Proposition `tight`) | `lean/Dimension.lean` |
+| Lean-verified | Quaternion encoding of CNF evaluation is exact under every assignment and takes only scalar values; the only idempotents of the quaternions over an ordered field are 0 and 1 (Paper A, Proposition `collapse`) | `lean/QuaternionEncoding.lean`, Part I |
+| Lean-verified | Elementary realisation equivalence: a language is in the polynomial class of a machine interface iff some correct model has a polynomial realisation; correct models always exist; an oracle interface puts every language in that class (Paper A, Proposition `realize`) | `lean/QuaternionEncoding.lean`, Parts II and III |
 | Exact certificate | `G(W5)` and `G(W7)` are unsatisfiable: rational matrices `A` with `A_vv = 1`, `A_uv = 1` on every edge of the clause-literal graph, and `tI - A` positive semidefinite for `t = m - 1/2` (Paper B, Proposition `cert`) | `data/certs/`, `checks/check_theta_cert.py` |
 | Finite check | 13 checks listed below (Papers A and B) | `checks/verify_all.py` |
 | Finite check | Affine flats in `{x·y = 1}`: maximum dimension `r - 1` (exhaustive, `r ≤ 3`); the `2^r - 1` construction partitions the set (`r ≤ 8`) | `checks/flat_cover_check.py`, `data/results/` |
@@ -48,11 +50,12 @@ Lean (needs `elan` or Lean 4.19.0 on `PATH`, and network access for the Mathlib 
 lean/replay.sh
 ```
 
-Expected: both files compile with exit code 0 and no `sorry`, and every `#print axioms` line lists only `propext`,
+Expected: all three files compile with exit code 0 and no `sorry`, and every `#print axioms` line lists only `propext`,
 `Classical.choice` and `Quot.sound`. Expected hashes: `Fooling.lean` `a1ba285e594e6101f70e1cc0e09d5695972299a48ff909c8b99b1fad6af9ad15`,
-`Dimension.lean` `27ad6cf07480da584ce3c5bb9088118f54ec1b501c7752dd6e2ad0c9750cb062`. The log of a replay is
-`data/results/lean_replay.log`; the same two files were also compiled on a second, independent machine with the same
-hashes and the same axioms.
+`Dimension.lean` `27ad6cf07480da584ce3c5bb9088118f54ec1b501c7752dd6e2ad0c9750cb062`,
+`QuaternionEncoding.lean` `25c4c008abc77224e59895f0b3ec74f728673b2ef2c383ebae61eb5edf635c4d`. The log of a replay is
+`data/results/lean_replay.log`; `Fooling.lean` and `Dimension.lean` were also compiled on a second, independent machine
+with the same hashes and the same axioms.
 
 Optional, to regenerate the theta table (needs `numpy`, `cvxpy`, `scs`; a numerical solver proposes matrices and only
 the exact check is trusted):
@@ -65,7 +68,7 @@ python3 -I -B checks/theta_search.py data/instances/*.cnf theta.json
 
 | Key | Paper | What is checked | Size |
 |---|---|---|---|
-| A1_scalar_collapse_3vars | A | the quaternion encoding takes only the scalar values 0 and 1 | 2,952 formulas, 23,616 evaluations |
+| A1_scalar_collapse_3vars | A | the quaternion encoding takes only the scalar values 0 and 1 (now also proved in Lean) | 2,952 formulas, 23,616 evaluations |
 | A1_idempotents_box3 | A | the only idempotent integer quaternions in `[-3,3]^4` are 0 and 1 | 2,401 quaternions |
 | A2_tight_model_Qpow2n | A | the model-indicator representation has rank `2^n` | `n ≤ 4` |
 | A2_hall_fooling_family | A | `F_a ∧ F_b` (`a ≠ b`) has a valid 2-pigeon Hall certificate and is refuted by unit propagation; `F_a ∧ F_a` is satisfiable | 1,302 ordered pairs, `n ≤ 5` |
@@ -82,7 +85,7 @@ python3 -I -B checks/theta_search.py data/instances/*.cnf theta.json
 ## Files
 
 ```
-lean/            Fooling.lean, Dimension.lean, lakefile.toml, lean-toolchain, replay.sh
+lean/            Fooling.lean, Dimension.lean, QuaternionEncoding.lean, lakefile.toml, lean-toolchain, replay.sh
 checks/          verify_all.py, hall_check.py, flat_cover_check.py, check_theta_cert.py, theta_search.py
 data/certs/      exact theta certificates for G(W5) and G(W7): clauses, D = 10^4, the integer matrix D·A, t = (2m-1)/2
 data/instances/  DIMACS files of every instance in Paper B's theta table
@@ -94,8 +97,9 @@ SHA256SUMS       hashes of every file above
 `flats.csv` is the data of Figure 1 of Paper A and `theta.csv` the data of Figure 1 of Paper B.
 
 The scripts were written for this repository and depend on no other code. `hall_check.py` implements the definition
-of a Hall certificate in Paper B directly. The quaternion encoding audited in Paper A is due to K. A. Katayama; its Lean
-reconstruction is not redistributed here, and the scalar-collapse statement is checked in Python (A1).
+of a Hall certificate in Paper B directly. `QuaternionEncoding.lean` uses its own definitions; it analyses the assumptions of a quaternion proposal attributed to
+K. A. Katayama, whose own Lean reconstruction is not redistributed here. Its Part II and III results are statements
+about where the computational obligation lies, not a route to any conclusion about P versus NP.
 
 ## Use of AI tools
 
